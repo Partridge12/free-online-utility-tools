@@ -4,7 +4,7 @@ Browser-based PDF editors, image converters, QR code studios, and everyday produ
 
 **Live Directory:** [https://partridge12.github.io/free-online-utility-tools/](https://partridge12.github.io/free-online-utility-tools/)
 
-## Included Resources (9)
+## Included Resources (10)
 
 - **[Background Remover Free — Local Cutout Studio (2027)](https://backgroundremover.dev/)** (`Image Tools`) — Remove image backgrounds free in your browser in 2027. Instant transparent PNG or white backgrounds with zero uploads.
 - **[Compress PDF Online Free: No Upload, No Sign-Up (2027)](https://compresspdf.dev/)** (`PDF Tools`) — Compress PDF files locally in your browser for free. Files never leave your device. Shrink PDFs for email.
@@ -15,6 +15,7 @@ Browser-based PDF editors, image converters, QR code studios, and everyday produ
 - **[QR Code Builder — Frames, Logos & Print Studio (2027)](https://qrbuilder.dev/)** (`QR Code Tools`) — Design branded QR codes with CTA frames, custom dots, center logos, contrast checks & print sheets (2027). 100% local.
 - **[QR Code Generator: Free, PNG & SVG (2027)](https://qrcodegenerator.dev/)** (`QR Code Tools`) — Free QR code generator for links, Wi-Fi, vCard, email, SMS & text. PNG or SVG, no sign-up, never expires.
 - **[Flip a Coin Online: Fair 50/50 Heads or Tails (2027)](https://tosscoin.dev/)** (`Everyday Utilities`) — Flip a fair 50/50 virtual coin for Heads or Tails. Web Crypto randomness, multi-flip stats & streaks.
+- **[Background Check Estimator & Screening Comparison Guide](https://backgroundcheck.dev/)** (`Screening Tools`) — Free interactive FCRA, cost, and turnaround estimator for background checks, with side-by-side comparisons of consumer people-search and B2B employment screening services plus compliance guides.
 
 ## Related Resource Hubs
 
